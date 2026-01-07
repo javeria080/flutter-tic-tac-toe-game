@@ -1,0 +1,32 @@
+name: flutter_application_21
+description: "A simple Tic Tac Toe application without audio."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets section ko clean kar diya hai
+  assets:
+    # Sirf images rakhein agar aap use kar rahe hain
+     - assets/areeshah.png
+     - assets/malaikah.png
+     - assets/zainab.png
+     - assets/zumer.png
+     - assets/javeria.png
+    
