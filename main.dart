@@ -226,7 +226,11 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
       board[index] = isP1Turn ? "X" : "O";
       if (_checkWinner()) {
         winner = isP1Turn ? widget.p1 : widget.p2;
-        if (isP1Turn) p1Score++; else p2Score++;
+        if (isP1Turn) {
+          p1Score++;
+        } else {
+          p2Score++;
+        }
         _shakeAnim.repeat(reverse: true);
       } else if (!board.contains("")) {
         winner = "Draw";
